@@ -1,6 +1,6 @@
 {
   "name": "@appveen/data.stack-utils",
-  "version": "7.1.0",
+  "version": "8.1.0",
   "description": "General utility functions for appveen data.stack/datanimbus.io",
   "main": "index.js",
   "scripts": {
@@ -19,13 +19,13 @@
   "homepage": "https://github.com/appveen/data.stack-utils#readme",
   "dependencies": {
     "@azure/storage-blob": "^12.14.0",
-    "@datanimbus/mongoose": "^9.12.3",
+    "@datanimbus/mongoose": "^9.13.2",
     "@google-cloud/storage": "^6.9.1",
     "aws-sdk": "^2.1364.0",
     "axios": "^1.9.0",
-    "bullmq": "^5.66.4",
+    "bullmq": "^6.7.8",
     "got": "^11.8.6",
-    "ioredis": "^5.9.0",
+    "ioredis": "^6.0.0",
     "lodash": "^4.17.21",
     "log4js": "^6.7.1"
   }
