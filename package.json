@@ -1,6 +1,6 @@
 {
   "name": "@appveen/data.stack-utils",
-  "version": "8.1.0",
+  "version": "8.2.0",
   "description": "General utility functions for appveen data.stack/datanimbus.io",
   "main": "index.js",
   "scripts": {
@@ -27,6 +27,7 @@
     "got": "^11.8.6",
     "ioredis": "^6.0.0",
     "lodash": "^4.17.21",
-    "log4js": "^6.7.1"
+    "log4js": "^6.7.1",
+    "node-nats-streaming": "^0.3.2"
   }
 }
